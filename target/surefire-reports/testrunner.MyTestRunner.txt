@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: testrunner.MyTestRunner
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 14.45 s <<< FAILURE! -- in testrunner.MyTestRunner
+testrunner.MyTestRunner.runScenario["To verify data table for single col mutiple rows using direct list", "DataTable Feature"](4) -- Time elapsed: 3.678 s <<< FAILURE!
+java.lang.ArithmeticException: / by zero
+	at stepdefinitions.DataTableSteps.i_enter_the_data_for_single_col_mutiple_rows_using_list(DataTableSteps.java:26)
+	at ✽.I enter the data for single col mutiple rows using direct list(file:///C:/Users/tapas/eclipse-workspace/BDDWithPOM/src/test/resources/features/DataTable.feature:15)
+

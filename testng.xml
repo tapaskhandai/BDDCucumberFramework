@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BDDWithPOM Suite" parallel="classes" thread-count="4">
+    <test name="Cucumber Parallel Test">
+        <classes>
+            <class name="testrunner.MyTestRunner"/>
+        </classes>
+    </test>
+</suite>
